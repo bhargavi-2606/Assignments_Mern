@@ -1,0 +1,26 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/books
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \r
+
+    \    \"id\": 10,\r
+
+    \    \"name\": \"mahashweta\",\r
+
+    \    \"author\": \"James\",\r
+
+    \    \"subject\": \"Programming\",\r
+
+    \    \"price\": 500\r
+
+    \r
+
+    \r
+
+    }"
+order: 4000
